@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102d34">
+<title>FindBack — Campus Lost &amp; Found</title>
+<style>
+:root{--ink:#17323b;--muted:#547078;--teal:#08786c;--dark:#102f36;--line:#dce6e3;--surface:#fff;--bg:#f1f6f4;--amber:#8b5419;--radius:20px}*{box-sizing:border-box}[hidden]{display:none!important}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:var(--bg);font:15px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:inherit}button,input{font:inherit}button,a,input{touch-action:manipulation}button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #b26819;outline-offset:4px}button{cursor:pointer}button:disabled{opacity:.65;cursor:wait}header{background:#fff;border-bottom:1px solid var(--line);padding:16px max(20px,calc((100% - 1160px)/2));display:flex;justify-content:space-between;align-items:center;gap:16px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none}.logo{width:43px;height:43px;display:grid;place-items:center;border-radius:13px;background:var(--dark);color:#9de8ca;font-size:27px;font-weight:800}.brand strong{display:block;font-size:23px;letter-spacing:-1.1px;line-height:1.05}.brand small{font-size:11px;color:var(--muted);letter-spacing:.5px}nav{display:flex;align-items:center;gap:18px;font-size:13px;font-weight:700}nav a{text-decoration:none}main{max-width:1160px;margin:auto;padding:30px 22px 44px}.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:32px;align-items:center;padding:44px;border-radius:28px;background:linear-gradient(125deg,#102f36,#195453);color:#fff;overflow:hidden}.hero p{color:#c6e5df;max-width:500px;font-size:16px}.eyebrow{font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:#9ce9cb}.tag{display:inline-flex;align-items:center;gap:8px;padding:7px 13px;border-radius:999px;background:#def8ed;color:#17664c;font-size:12px;font-weight:750}.hero .tag{background:#ffffff12;color:#c7f6e6;border:1px solid #ffffff38}h1{font-size:clamp(36px,5vw,63px);line-height:1.04;letter-spacing:-2.4px;margin:16px 0}h2{font-size:23px;letter-spacing:-.65px;margin:0 0 8px}h3{font-size:17px;line-height:1.3;margin:0}p{margin:8px 0 16px}.muted{color:var(--muted)}.cta,button.primary{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:var(--teal);color:white;border:1px solid transparent;border-radius:11px;padding:12px 18px;font-weight:750;text-decoration:none;min-height:44px}.hero .cta{background:#a5efca;color:#13372e}.cta:hover,button.primary:hover{filter:brightness(.94)}.hero-visual{position:relative;min-height:230px;background:radial-gradient(circle at 80% 0%,#ffffff12,transparent 58%);border:1px solid #ffffff26;border-radius:22px;padding:22px;display:grid;gap:10px}.signal{display:flex;align-items:center;gap:11px;background:#ffffff10;border:1px solid #ffffff21;padding:13px;border-radius:14px}.signal .num{background:#a5efca;color:#15392e;border-radius:10px;width:36px;height:36px;display:grid;place-items:center;font-size:15px;font-weight:800;flex:none}.signal small{display:block;color:#c9e3dd;font-size:12px}.signal strong{font-size:15px}.signin{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:22px;align-items:start}.panel,form.report-card,.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:0 4px 18px #152b3308}.account-explainer{padding:18px 12px}.account-explainer ul{display:grid;gap:13px}.account-explainer li{padding:0;display:flex;align-items:center;gap:10px}.check{display:grid;place-items:center;width:25px;height:25px;flex:none;font-weight:850;background:#dff6ea;color:#10705c;border-radius:50%}label{display:grid;gap:7px;margin-bottom:15px;font-weight:650;font-size:14px}input:not([type=checkbox]){width:100%;border:1px solid #b8cdc9;border-radius:10px;background:#f9fcfb;padding:11px 12px;min-height:44px;color:var(--ink)}input[type=checkbox]{accent-color:var(--teal);width:18px;height:18px;vertical-align:middle;flex:none}input[type=file]{padding:10px;font-size:13px}input[type=file]::file-selector-button{background:#e2f3ec;color:#15614f;border:0;padding:7px 10px;border-radius:7px;font-weight:700;cursor:pointer}.secondary,.quiet{border:1px solid var(--line);background:#fff;color:var(--ink);padding:10px 14px;border-radius:10px;font-weight:700;min-height:42px}.secondary:hover,.quiet:hover{background:#e9f5f0}.wide{width:100%}.auth-actions{display:grid;gap:9px}.text-button{border:0;background:none;color:var(--teal);font-weight:750;text-decoration:underline;padding:8px}.status{overflow-wrap:anywhere;color:#246456;background:#ebf7f0;border:1px solid #d4ecdd;padding:12px 15px;border-radius:12px;margin:12px 0}.status:empty{display:none}.dashboard-head{display:flex;justify-content:space-between;gap:15px;align-items:flex-start;margin-bottom:22px}.dashboard-head h1{font-size:clamp(30px,4vw,42px);letter-spacing:-1.4px;margin:2px 0 5px}.dashboard-head p{margin:0}.account-chip{display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:flex-end}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin:20px 0}.stat{background:white;border:1px solid var(--line);border-radius:17px;padding:18px 20px}.stat small{display:block;color:var(--muted);font-weight:650}.stat strong{font-size:32px;letter-spacing:-1px;display:block;font-variant-numeric:tabular-nums}.stat span{font-size:12px;color:var(--muted)}.quick-actions{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:24px}.quick-actions button{border:1px solid var(--line);background:white;color:var(--ink);border-radius:16px;padding:18px;text-align:left;display:flex;align-items:center;gap:15px;font-weight:750;min-height:92px}.quick-actions button:hover{border-color:var(--teal);background:#edf9f3}.action-icon{display:grid;place-items:center;width:44px;height:44px;flex:none;border-radius:14px;font-size:23px;background:#fff0db;color:#85511d}.found-icon{background:#dff5ea;color:#246b51}.quick-actions small{display:block;color:var(--muted);font-weight:400;font-size:13px}.arrow{margin-left:auto;color:var(--muted);font-size:23px}.tabs{display:flex;gap:6px;overflow-x:auto;border-bottom:1px solid var(--line);padding:0 0 9px;margin-bottom:20px;scrollbar-width:thin}.tabs button{background:none;color:var(--muted);border:1px solid transparent;border-radius:10px;font-weight:700;white-space:nowrap;padding:10px 14px;min-height:42px}.tabs button[aria-current=true]{background:#deeee6;color:#125f4f;border-color:#cfe3d9}.count{font-size:11px;padding:3px 7px;border-radius:20px;background:#d2e7df;color:#1b5c4e;margin-left:5px}.pane-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}.pane-title p{margin:3px 0;color:var(--muted)}.report-layout{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(240px,.6fr);gap:17px;align-items:start}.type-switch{display:flex;gap:8px;margin-bottom:18px}.type-switch button{flex:1}.type-switch button[aria-pressed=true]{background:var(--dark);color:white}.report-card{padding:24px}.report-card .fields{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}.report-card .full{grid-column:1/-1}.photo-preview{width:100%;max-height:175px;object-fit:contain;background:#eef4f0;border-radius:10px;margin:8px 0 14px}.consent{display:flex;gap:9px;align-items:flex-start;background:#f0f6f2;padding:13px;border-radius:11px;font-weight:500;font-size:13px}.consent input{margin:2px 0 0}.help-card{background:#e7f3ed;border:none}.help-card ol{padding-left:21px;color:#345f55;font-size:14px;line-height:1.8}.list-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px;list-style:none;padding:0;margin:0}.list-grid li{background:white;border:1px solid var(--line);border-radius:17px;padding:18px;overflow-wrap:anywhere;box-shadow:0 3px 10px #152b3306}.list-grid .empty{grid-column:1/-1;text-align:center;padding:40px;color:var(--muted);border-style:dashed}.card-top{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-bottom:11px}.pill{font-size:11px;font-weight:750;border-radius:999px;background:#e7f1ec;color:#1f6953;padding:5px 10px;white-space:nowrap}.pill.lost,.pill.pending{background:#fff0db;color:#84521a}.pill.rejected,.pill.unavailable{background:#f6e8e8;color:#843f3f}.pill.recovered,.pill.approved,.pill.likely{background:#dff6e8;color:#166348}.pill.different{background:#f6e8e8;color:#843f3f}.id{font-size:11px;color:var(--muted);font-family:ui-monospace,monospace}.meta{font-size:13px;color:var(--muted);margin:6px 0 12px}.evidence{display:grid;gap:5px;margin:12px 0;font-size:13px;color:#3b6359}.evidence span:before{content:"✓ ";font-weight:800;color:#2b8167}.ai-info{background:#eef6f0;border-radius:9px;padding:10px;font-size:13px;margin:10px 0}.claim-form{border-top:1px solid var(--line);margin-top:13px;padding-top:13px}.claim-form output{display:block;font-size:13px;overflow-wrap:anywhere;margin-top:8px}.pickup{background:#fff2d9;color:#694411;border:1px solid #e7cb99;border-radius:14px;padding:15px 18px;margin-bottom:18px;overflow-wrap:anywhere}.pickup code{font-size:21px;display:block;font-weight:800;letter-spacing:1px}.pickup p{margin:6px 0;font-size:13px}.pickup .secondary{margin-top:10px}.small-photo{max-width:150px;max-height:120px;border-radius:10px;margin:8px}.desk-card{margin:12px 0;background:white;border:1px solid var(--line);padding:18px;border-radius:14px}.desk-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}footer{text-align:center;color:var(--muted);font-size:13px;padding:20px}.help-text{font-size:13px;color:var(--muted)}@media(max-width:720px){header{padding:14px 16px}nav a:first-child{display:none}main{padding:18px 14px 32px}.hero{padding:25px;grid-template-columns:1fr;gap:16px}.hero-visual{min-height:0;padding:12px}.hero h1{letter-spacing:-1.5px}.signin,.report-layout{grid-template-columns:1fr;gap:14px}.account-explainer{padding:5px 8px}.stats{gap:8px}.stat{padding:13px 10px}.stat strong{font-size:27px}.stat small{font-size:12px}.stat span{display:none}.dashboard-head{flex-direction:column}.account-chip{justify-content:flex-start}.quick-actions{gap:8px}.quick-actions button{padding:12px;gap:8px;min-height:90px;font-size:14px}.quick-actions small{font-size:11px}.action-icon{width:34px;height:34px;font-size:18px}.arrow{display:none}.report-card .fields{grid-template-columns:1fr}.panel,.report-card{padding:17px}.tabs{gap:3px}.tabs button{padding:9px 10px}.type-switch{margin-bottom:13px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}} 
+</style>
+</head>
+<body>
+<header><a class="brand" href="/"><span class="logo" aria-hidden="true">↻</span><span><strong>FindBack<span style="color:#16816b">.</span></strong><small>CAMPUS RECOVERY PLATFORM</small></span></a><nav aria-label="Account navigation"><a id="howLink" href="#how">How it works</a><a href="#account" id="accountLink">Sign in</a><span class="tag" id="topRole" hidden>Student</span></nav></header>
+<main>
+<div id="public">
+<section class="hero" id="how">
+<div><span class="tag">✦ AI-assisted campus recovery</span><h1>Lost it?<br>Let's find it.</h1><p>Report lost or found belongings, discover potential matches with Gemini AI, and get your item back through a secure campus handover.</p><a class="cta" href="#account">Get started <span aria-hidden="true">→</span></a></div>
+<div class="hero-visual" aria-label="How FindBack works"><span class="eyebrow">Four steps to a reunion</span><div class="signal"><span class="num">01</span><div><strong>Report your item</strong><small>Photo, place and time</small></div></div><div class="signal"><span class="num">02</span><div><strong>Find likely matches</strong><small>Evidence and Gemini visual review</small></div></div><div class="signal"><span class="num">03</span><div><strong>Verify ownership</strong><small>Private identifying detail</small></div></div><div class="signal"><span class="num">04</span><div><strong>Recover safely</strong><small>Pickup code and custodian approval</small></div></div></div>
+</section>
+<section class="signin" id="account" aria-label="Account access">
+<div class="account-explainer"><span class="eyebrow" style="color:#16705d">Your campus. Your belongings.</span><h2>Less searching. More certainty.</h2><p class="muted">A private account keeps your reports and recovery journey available on any device.</p><ul style="list-style:none;padding:0"><li><span class="check">✓</span>Get notified in your dashboard when a match appears.</li><li><span class="check">✓</span>AI supports matching; a person verifies the claim.</li><li><span class="check">✓</span>Private photos and pickup codes stay protected.</li></ul></div>
+<div class="panel"><h2>Welcome to FindBack</h2><p class="muted">Sign in or create your account to continue.</p><form id="login"><label>Email address<input name="email" type="email" autocomplete="email" placeholder="you@example.com" required></label><label>Password<input name="password" type="password" autocomplete="current-password" minlength="6" placeholder="At least 6 characters" required></label><div class="auth-actions"><button class="primary" value="login">Sign in</button><button value="signup" class="secondary">Create account</button><button type="button" id="reset" class="text-button">Forgot password?</button></div></form><p id="accountStatus" role="status" class="status">Connecting to Firebase Authentication…</p></div></section>
+</div>
+<div id="private" hidden>
+<div class="dashboard-head" id="dashboard"><div><span class="eyebrow" style="color:#15715e">Your recovery dashboard</span><h1>Find your way back.</h1><p id="signedInText" class="muted"></p></div><div class="account-chip"><span class="tag" id="connection">Checking connection…</span><button id="logout" class="quiet">Sign out</button></div></div>
+<div class="stats" aria-label="Your activity"><div class="stat"><small>My reports</small><strong id="statReports">—</strong><span>All your filed reports</span></div><div class="stat"><small>Possible matches</small><strong id="statMatches">—</strong><span>Active matching suggestions</span></div><div class="stat"><small>Recovered</small><strong id="statRecovered">—</strong><span>Reports safely resolved</span></div></div>
+<div class="quick-actions"><button type="button" data-report="Lost"><span class="action-icon" aria-hidden="true">?</span><span>I lost something<small>Report a missing item</small></span><span class="arrow" aria-hidden="true">→</span></button><button type="button" data-report="Found"><span class="action-icon found-icon" aria-hidden="true">✓</span><span>I found something<small>Help someone recover an item</small></span><span class="arrow" aria-hidden="true">→</span></button></div>
+<div class="tabs" aria-label="Dashboard sections"><button data-pane="reportPane" aria-current="true">Report</button><button data-pane="matchPane">Matches <span class="count" id="matchCount">—</span></button><button data-pane="inboxPane">Alerts <span class="count" id="alertCount">—</span></button><button data-pane="reportsPane">My items</button><button data-pane="claimsPane">My claims</button><button data-pane="adminPanel" id="adminTab" hidden>Recovery desk</button></div>
+<p id="status" class="status" role="status"></p>
+<div id="pickupPanel" class="pickup" hidden><strong>Save your private pickup code</strong><code id="pickupCode"></code><p>Keep this code safe. Show it only to the custodian when collecting the verified item. It will not be shown again after you sign out or reload.</p><button class="secondary" type="button" id="dismissPickup">I've saved the code</button></div>
+<section class="dashboard-pane" id="reportPane"><div class="pane-title"><div><h2>Report an item</h2><p>Tell us what happened. We'll look for potential matches.</p></div></div><div class="report-layout"><div><div class="type-switch" aria-label="Report type"><button class="secondary" data-kind="Lost" aria-pressed="true">Lost item</button><button class="secondary" data-kind="Found" aria-pressed="false">Found item</button></div><div id="forms"></div></div><aside class="panel help-card"><h3>Make your report count</h3><ol><li>Describe the item, including its colour and type.</li><li>Use an accurate campus location and time.</li><li>Add a clear item-only photo.</li><li>Allow Gemini review if you have permission to share the photo.</li></ol><p class="help-text">Never include faces, IDs, personal numbers or secret ownership details in item photos or descriptions.</p></aside></div></section>
+<section class="dashboard-pane" id="matchPane" hidden><div class="pane-title"><div><h2>Possible matches</h2><p>Review the evidence before submitting a private ownership claim.</p></div><button class="quiet refresh" type="button">Refresh</button></div><ul class="list-grid" id="matches" aria-live="polite"></ul></section>
+<section class="dashboard-pane" id="inboxPane" hidden><div class="pane-title"><div><h2>Match alerts</h2><p>Updates for the items reported by your account.</p></div><button class="quiet refresh" type="button">Refresh</button></div><ul class="list-grid" id="inbox" aria-live="polite"></ul></section>
+<section class="dashboard-pane" id="reportsPane" hidden><div class="pane-title"><div><h2>My reported items</h2><p>Track your lost and found reports from here.</p></div><button class="quiet refresh" type="button">Refresh</button></div><ul class="list-grid" id="reports"></ul></section>
+<section class="dashboard-pane" id="claimsPane" hidden><div class="pane-title"><div><h2>My ownership claims</h2><p>Follow the verification and pickup process.</p></div><button class="quiet refresh" type="button">Refresh</button></div><ul class="list-grid" id="myClaims"></ul></section>
+<section class="dashboard-pane" id="adminPanel" hidden><div class="pane-title"><div><h2>Recovery desk</h2><p>Authorized custodians only. Verify the private detail physically before approval.</p></div><button id="load" class="quiet" type="button">Refresh claims</button></div><p id="deskStatus" class="status" role="status"></p><div id="queue"></div></section>
+</div></main><footer>FindBack · Campus lost &amp; found · Human-verified recovery</footer>
+<script type="module">
+import {initializeApp} from "https://www.gstatic.com/firebasejs/13.5.0/firebase-app.js";
+import {getAuth, onAuthStateChanged, signInWithEmailAndPassword, createUserWithEmailAndPassword, signOut, sendPasswordResetEmail} from "https://www.gstatic.com/firebasejs/13.5.0/firebase-auth.js";
+const firebaseConfig={
+ apiKey:"AIzaSyDkN28zpj2XCH6hy1oS1yh9sJO7Wg6E8lQ",
+ authDomain:"my-project-new-ai-project.firebaseapp.com",
+ projectId:"my-project-new-ai-project",
+ storageBucket:"my-project-new-ai-project.firebasestorage.app",
+ messagingSenderId:"1053874405328",
+ appId:"1:1053874405328:web:5646d493f87775605fc3d5"
+};
+const auth=getAuth(initializeApp(firebaseConfig)), $=s=>document.querySelector(s);
+const statusLine=$('#status'), accountStatus=$('#accountStatus');
+let refreshGeneration=-1, signedIn=false, isAdmin=false, generation=0, photoUrls=[], selectedKind='Lost';
+function message(target,value){target.textContent=value;}
+function element(tag,text,cls){const el=document.createElement(tag);if(text!==undefined)el.textContent=text;if(cls)el.className=cls;return el;}
+function pill(value){return element('span',value,'pill '+value.toLowerCase().replace(/[^a-z]/g,''));}
+function clearPhotos(){for(const url of photoUrls)URL.revokeObjectURL(url);photoUrls=[];}
+function showPane(id,scroll=false){
+  if(id==='adminPanel'&&!isAdmin)return;
+  document.querySelectorAll('.dashboard-pane').forEach(p=>p.hidden=p.id!==id);
+  document.querySelectorAll('[data-pane]').forEach(b=>b.setAttribute('aria-current',String(b.dataset.pane===id)));
+  if(id==='adminPanel')desk();
+  if(scroll)$('#'+id).scrollIntoView({block:'start'});
+}
+function selectKind(kind){
+  selectedKind=kind;
+  document.querySelectorAll('[data-kind]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.kind===kind)));
+  document.querySelectorAll('[data-form-kind]').forEach(f=>f.hidden=f.dataset.formKind!==kind);
+}
+document.querySelectorAll('[data-pane]').forEach(b=>b.onclick=()=>showPane(b.dataset.pane));
+document.querySelectorAll('[data-report]').forEach(b=>b.onclick=()=>{selectKind(b.dataset.report);showPane('reportPane',true);});
+document.querySelectorAll('[data-kind]').forEach(b=>b.onclick=()=>selectKind(b.dataset.kind));
+document.querySelectorAll('.refresh').forEach(b=>b.onclick=async()=>{b.disabled=true;try{await refresh();}catch(err){message(statusLine,err.message);}finally{b.disabled=false;}});
+$('#dismissPickup').onclick=()=>{$('#pickupPanel').hidden=true;$('#pickupCode').textContent='';};
+async function api(url,data){
+  if(!auth.currentUser) throw Error('Sign in to continue.');
+  const headers={Authorization:'Bearer '+await auth.currentUser.getIdToken()};
+  const options={headers};
+  if(data!==undefined){headers['Content-Type']='application/json';options.method='POST';options.body=JSON.stringify(data);}
+  const res=await fetch(url,options);
+  const result=await res.json();
+  if(!res.ok)throw Error(typeof result.detail==='string'?result.detail:'Request failed. Try again.');
+  return result;
+}
+function safeAuthError(error){
+  const map={'auth/invalid-credential':'Email or password is incorrect.','auth/email-already-in-use':'Account already exists. Sign in instead.','auth/weak-password':'Choose a password of at least six characters.','auth/too-many-requests':'Too many attempts. Try later.','auth/network-request-failed':'Check your internet connection.'};
+  return map[error.code]||'Authentication failed. Check Firebase configuration and credentials.';
+}
+$('#login').onsubmit=async e=>{
+  e.preventDefault();const form=e.currentTarget, buttons=form.querySelectorAll('button');
+  buttons.forEach(b=>b.disabled=true);
+  try{
+    const email=form.elements.email.value.trim(),password=form.elements.password.value;
+    if(e.submitter?.value==='signup')await createUserWithEmailAndPassword(auth,email,password);
+    else await signInWithEmailAndPassword(auth,email,password);
+    form.reset();
+  }catch(err){message(accountStatus,safeAuthError(err));}
+  finally{buttons.forEach(b=>b.disabled=false);}
+};
+$('#reset').onclick=async()=>{
+  const email=$('#login').elements.email;
+  if(!email.reportValidity())return;
+  try{await sendPasswordResetEmail(auth,email.value.trim());message(accountStatus,'If the account exists, a reset email has been requested.');}
+  catch(err){message(accountStatus,safeAuthError(err));}
+};
+$('#logout').onclick=()=>signOut(auth).catch(()=>message(accountStatus,'Sign-out failed. Please retry.'));
+onAuthStateChanged(auth,async user=>{
+  generation++;signedIn=!!user;isAdmin=false;clearPhotos();
+  for(const selector of ['#reports','#matches','#inbox','#myClaims','#queue'])$(selector).replaceChildren();
+  for(const selector of ['#statReports','#statMatches','#statRecovered','#matchCount','#alertCount'])$(selector).textContent='—';
+  for(const selector of ['#status','#deskStatus','#pickupCode'])$(selector).textContent='';
+  $('#pickupPanel').hidden=true;$('#adminTab').hidden=true;$('#topRole').hidden=!user;
+  $('#topRole').textContent='Student';$('#public').hidden=!!user;$('#private').hidden=!user;
+  $('#accountLink').hidden=!!user;$('#howLink').hidden=!!user;
+  document.querySelectorAll('[data-form-kind]').forEach(f=>{f.reset();f.querySelector('.photo-preview').hidden=true;f.querySelector('.photo-preview').removeAttribute('src');});
+  selectKind('Lost');showPane('reportPane');
+  if(!user){message(accountStatus,'Sign in or create an account to begin.');return;}
+  message($('#signedInText'),user.email);message($('#connection'),'Checking connection…');
+  const current=generation;
+  try{
+    const me=await api('/me');
+    if(current!==generation)return;
+    isAdmin=me.admin===true;$('#adminTab').hidden=!isAdmin;
+    $('#topRole').textContent=isAdmin?'Custodian':'Campus member';
+    await refresh();
+  }catch(err){if(current===generation){message(statusLine,err.message);message($('#connection'),'Connection unavailable');}}
+});
+function empty(list,text){if(!list.children.length)list.append(element('li',text,'empty'));}
+function cardHeader(card,left,right){const top=element('div',undefined,'card-top');top.append(left,right);card.append(top);}
+async function refresh(){
+  if(!signedIn||refreshGeneration===generation)return;
+  const current=generation;refreshGeneration=current;
+  try{
+    const [reports,pairs,claims]=await Promise.all([api('/reports'),api('/matches'),api('/claims')]);
+    if(current!==generation)return;
+    const list=$('#reports'), matches=$('#matches'), inbox=$('#inbox'), myClaims=$('#myClaims');
+    list.replaceChildren();matches.replaceChildren();inbox.replaceChildren();myClaims.replaceChildren();
+    message($('#connection'),'Cloud connected');
+    message($('#statReports'),reports.length);message($('#statMatches'),pairs.length);message($('#statRecovered'),reports.filter(r=>r.state==='Recovered').length);
+    message($('#matchCount'),pairs.length);message($('#alertCount'),pairs.length);
+    for(const r of reports){
+      const li=element('li');
+      cardHeader(li,pill(r.kind),pill(r.state));
+      li.append(element('h3',r.description),element('p',r.place+' · '+r.moment.replace('T',' '),'meta'),element('p','#'+r.id,'id'));
+      if(r.state==='Open'&&pairs.some(p=>(p.lost===r.id||p.found===r.id)&&p.ai_allowed&&!p.visual)){
+        const retry=element('button','Retry Gemini review','secondary wide');retry.type='button';
+        retry.onclick=async()=>{retry.disabled=true;try{const result=await api('/visual-review',{id:r.id});message(statusLine,result.ai);await refresh();}catch(err){message(statusLine,err.message);}finally{retry.disabled=false;}};
+        li.append(retry);
+      }
+      list.append(li);
+    }
+    for(const c of claims){
+      const li=element('li');cardHeader(li,pill(c.state),element('span','#'+c.id,'id'));
+      li.append(element('h3','Ownership claim'),element('p','Lost #'+c.lost+' / Found #'+c.found,'meta'));
+      const guide={Pending:'Waiting for the custodian to verify your private detail.',Approved:'Bring your saved pickup code to the campus recovery desk.',Recovered:'Handover confirmed. Your item is marked recovered.',Rejected:'The custodian did not approve this claim.',Unavailable:'An item in this pair is no longer available.'};
+      li.append(element('p',guide[c.state]||c.state));myClaims.append(li);
+    }
+    for(const pair of pairs){
+      const li=element('li');cardHeader(li,pill('Potential match'),pill(pair.visual||'Local evidence'));
+      li.append(element('h3',pair.item+' ↔ '+pair.found_item),element('p',pair.place,'meta'));
+      const evidence=element('div',undefined,'evidence');for(const reason of pair.reasons)evidence.append(element('span',reason));li.append(evidence);
+      li.append(element('p',pair.visual?'Gemini visual review: '+pair.visual+' · '+pair.model:pair.ai_allowed?'AI review pending or unavailable.':'Local matching only — AI consent not given by both reports.','ai-info'));
+      const alert=element('li');cardHeader(alert,pill('New possibility'),element('span','Match alert','id'));alert.append(element('h3',pair.item+' ↔ '+pair.found_item),element('p',pair.place,'meta'));
+      const open=element('button','Review matching evidence','secondary wide');open.onclick=()=>showPane('matchPane');alert.append(open);inbox.append(alert);
+      const previous=claims.find(c=>c.lost===pair.lost&&c.found===pair.found&&c.state!=='Rejected');
+      if(pair.can_claim&&!previous){
+        const form=element('form',undefined,'claim-form');
+        form.innerHTML='<label>Private ownership detail<input required minlength="4" maxlength="300" name="detail" placeholder="e.g. hidden marking or engraving"></label><button class="primary wide">Submit ownership claim</button><output role="status"></output>';
+        form.onsubmit=async event=>{
+          event.preventDefault();const btn=form.querySelector('button'),out=form.querySelector('output');btn.disabled=true;const actionGeneration=generation;
+          try{
+            const result=await api('/claim',{lost:pair.lost,found:pair.found,detail:form.elements.detail.value});
+            if(actionGeneration!==generation)return;
+            form.elements.detail.value='';
+            message($('#pickupCode'),result.code);$('#pickupPanel').hidden=false;
+            message(statusLine,'Ownership claim submitted. Save your pickup code.');$('#pickupPanel').scrollIntoView({block:'nearest'});
+            await refresh();showPane('claimsPane');
+          }catch(err){if(actionGeneration===generation){message(out,err.message);btn.disabled=false;}}
+        };li.append(form);
+      }else if(previous)li.append(element('p','Claim status: '+previous.state,'meta'));
+      else li.append(element('p','A matching lost report exists. A custodian will verify any claim.','meta'));
+      matches.append(li);
+    }
+    empty(list,'No reports yet. Use Report to add your first item.');
+    empty(matches,'No possible matches yet. We will check new reports as they arrive.');
+    empty(inbox,'No active alerts. New matching suggestions will appear here.');
+    empty(myClaims,'No ownership claims yet. Start from a potential match.');
+  }catch(err){
+    if(current===generation)message($('#connection'),'Connection unavailable');
+    throw err;
+  }finally{if(refreshGeneration===current)refreshGeneration=-1;}
+}
+setInterval(()=>{if(signedIn&&!document.hidden&&!document.querySelector('#matches input:focus')&&!Array.from(document.querySelectorAll('#matches input')).some(i=>i.value))refresh().catch(()=>message(statusLine,'Could not refresh. Try again.'));},45000);
+async function jpeg(file){
+  if(!file?.size)throw Error('Please attach a photo.');
+  if(file.size>5000000)throw Error('Choose an image under 5 MB.');
+  const img=await createImageBitmap(file), scale=Math.min(1,700/Math.max(img.width,img.height)),canvas=document.createElement('canvas');
+  canvas.width=Math.max(1,Math.round(img.width*scale));canvas.height=Math.max(1,Math.round(img.height*scale));
+  canvas.getContext('2d').drawImage(img,0,0,canvas.width,canvas.height);img.close();
+  return canvas.toDataURL('image/jpeg',0.75).split(',')[1];
+}
+for(const kind of ['Lost','Found']){
+  const f=element('form',undefined,'report-card');f.dataset.formKind=kind;f.hidden=kind!==selectedKind;
+  f.innerHTML='<h3>'+kind+' item details</h3><p class="muted">All report fields are required.</p><div class="fields"><label class="full">Item description<input name="description" maxlength="300" placeholder="e.g. Black earbuds in a blue case" required></label><label>Campus location<input name="place" maxlength="100" placeholder="e.g. Library, first floor" required></label><label>Approximate date &amp; time<input name="when" type="datetime-local" required></label><label class="full">Item photo<input required name="photo" type="file" accept="image/png,image/jpeg,image/webp"></label></div><img class="photo-preview" alt="Preview of your attached item photograph" hidden><label class="consent"><input type="checkbox" name="ai_consent"><span><strong>Allow Gemini photo matching</strong><br>Send this item photo for comparison with other consenting reports. Optional.</span></label><button class="primary wide">Submit '+kind.toLowerCase()+' report</button>';
+  $('#forms').append(f);
+  const preview=f.querySelector('.photo-preview');
+  f.elements.photo.onchange=async()=>{
+    const file=f.elements.photo.files[0];preview.hidden=true;preview.removeAttribute('src');
+    if(!file)return;
+    try{const image=await jpeg(file);if(f.elements.photo.files[0]===file){preview.src='data:image/jpeg;base64,'+image;preview.hidden=false;}}
+    catch(err){f.elements.photo.value='';message(statusLine,err.message);}
+  };
+  f.onsubmit=async e=>{
+    e.preventDefault();const btn=f.querySelector('button');btn.disabled=true;const actionGeneration=generation;
+    try{
+      message(statusLine,'Saving report and checking possible matches…');
+      const data=Object.fromEntries(new FormData(f));data.kind=kind;data.ai_consent=f.elements.ai_consent.checked;data.photo=await jpeg(data.photo);
+      if(actionGeneration!==generation)return;
+      const result=await api('/reports',data);
+      if(actionGeneration!==generation)return;
+      f.reset();preview.hidden=true;preview.removeAttribute('src');message(statusLine,kind+' report saved. '+result.matches+' candidate(s). '+result.ai);
+      await refresh();showPane(result.matches?'matchPane':'reportsPane');
+    }catch(err){if(actionGeneration===generation)message(statusLine,err.message);}finally{btn.disabled=false;}
+  };
+}
+async function loadPhoto(rid,parent){
+  const current=generation;
+  const res=await fetch('/photo/'+encodeURIComponent(rid),{headers:{Authorization:'Bearer '+await auth.currentUser.getIdToken()}});
+  if(!res.ok||current!==generation)return;
+  const blob=await res.blob();if(current!==generation)return;
+  const url=URL.createObjectURL(blob);photoUrls.push(url);
+  const img=element('img');img.className='small-photo';img.alt='Private report item photo';img.src=url;parent.append(img);
+}
+async function desk(){
+  const current=generation,queue=$('#queue'), status=$('#deskStatus');
+  try{
+    const rows=await api('/desk');
+    if(current!==generation)return;
+    queue.replaceChildren();clearPhotos();
+    for(const row of rows){
+      const panel=element('form',undefined,'desk-card');
+      panel.append(element('strong',row.state+' · Claim #'+row.id),element('p','Lost: '+row.lost_item+' / Found: '+row.found_item+' · '+row.place),element('p','Private detail: '+row.detail));
+      const photos=element('div');panel.append(photos);
+      const view=element('button','View private item photos','secondary');view.type='button';
+      view.onclick=async()=>{view.disabled=true;try{await Promise.all([loadPhoto(row.lost,photos),loadPhoto(row.found,photos)]);}catch(err){message(status,err.message);}};panel.append(view);
+      if(row.state==='Approved')panel.insertAdjacentHTML('beforeend','<label>Pickup code from claimant<input name="code" required></label><label><span><input name="verified" type="checkbox" required> Physical handover completed</span></label>');
+      else panel.insertAdjacentHTML('beforeend','<label><span><input name="verified" type="checkbox"> Private identifying detail physically verified</span></label>');
+      for(const action of row.state==='Pending'?['Approve','Reject']:['Handover']){
+        const btn=element('button',action==='Approve'?'Approve verified claim':action,action==='Reject'?'secondary':'primary');btn.value=action;panel.append(btn);
+      }
+      panel.onsubmit=async e=>{
+        e.preventDefault();const btn=e.submitter;btn.disabled=true;
+        try{
+          const result=await api('/decision',{id:row.id,action:btn.value,code:panel.elements.code?.value,verified:panel.elements.verified.checked});
+          message(status,'Claim '+result.state+'.');await refresh();await desk();
+        }catch(err){message(status,err.message);}finally{btn.disabled=false;}
+      };
+      queue.append(panel);
+    }
+    if(!rows.length)queue.append(element('p','No claims awaiting action.'));
+  }catch(err){message(status,err.message);}
+}
+$('#load').onclick=desk;
+</script></body></html>
